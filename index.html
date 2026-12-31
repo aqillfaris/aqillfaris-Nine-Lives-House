@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aqill Nine Lives House — Cat Shop, Hotel & Feline Vet</title>
+  <meta name="description" content="Aqill Nine Lives House: Boutique cat essentials, luxury stress-free cat boarding hotel, and feline-only veterinary clinic." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23C66B3D'/%3E%3Ccircle cx='32' cy='38' r='12' fill='%23FAF6F0'/%3E%3Ccircle cx='18' cy='24' r='5.5' fill='%23FAF6F0'/%3E%3Ccircle cx='32' cy='18' r='5.5' fill='%23FAF6F0'/%3E%3Ccircle cx='46' cy='24' r='5.5' fill='%23FAF6F0'/%3E%3C/svg%3E" />
+</head>
+<body>
+  <!-- Announcement Bar -->
+  <div class="announcement-bar">
+    <span>Free local delivery over <strong>RM 150</strong> · Use code <code>NINELIVES10</code> for 10% off</span>
+    <span class="announcement-divider">·</span>
+    <button type="button" class="announcement-link" data-nav="vet">24/7 Vet Emergency: +60 12-999 0911</button>
+  </div>
+
+  <!-- Sticky Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="Aqill Nine Lives House home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="36" height="36" fill="none">
+            <rect width="40" height="40" rx="12" fill="#C66B3D"/>
+            <path d="M9 21L20 11L31 21" stroke="#FAF6F0" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="20" cy="26.5" r="5.5" fill="#FAF6F0"/>
+            <circle cx="13.5" cy="20.5" r="2.3" fill="#FAF6F0"/>
+            <circle cx="20" cy="17.8" r="2.3" fill="#FAF6F0"/>
+            <circle cx="26.5" cy="20.5" r="2.3" fill="#FAF6F0"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-title">Aqill Nine Lives</span>
+          <span class="brand-sub">HOUSE · SHOP · HOTEL · VET</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="#home" data-nav-link="home">Home</a>
+        <a href="#shop" data-nav-link="shop">Shop</a>
+        <a href="#hotel" data-nav-link="hotel">Cat Hotel</a>
+        <a href="#vet" data-nav-link="vet">Vet Clinic</a>
+        <a href="#account" data-nav-link="account">My Cats</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="btn-open-search" aria-label="Search shop and services" title="Search (Ctrl+K)">
+          <span data-icon="search"></span>
+        </button>
+        <button type="button" class="icon-btn" id="btn-open-wishlist" aria-label="Saved items" title="Wishlist">
+          <span data-icon="heart"></span>
+          <span class="badge-dot" id="wishlist-badge" hidden>0</span>
+        </button>
+        <button type="button" class="cart-btn" id="btn-open-cart" aria-label="Shopping cart">
+          <span data-icon="bag"></span>
+          <span class="cart-label">Cart</span>
+          <span class="cart-count" id="cart-badge">0</span>
+        </button>
+        <button type="button" class="cat-pill-btn" id="btn-header-cat" title="Switch active cat profile">
+          <span class="cat-pill-emoji" id="header-cat-emoji">🐱</span>
+          <span class="cat-pill-name" id="header-cat-name">Mochi</span>
+        </button>
+        <button type="button" class="icon-btn mobile-menu-btn" id="btn-mobile-menu" aria-label="Toggle menu">
+          <span data-icon="menu"></span>
+        </button>
+      </div>
+    </div>
+    <!-- Mobile nav drawer -->
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <a href="#home" data-nav-link="home">Home</a>
+      <a href="#shop" data-nav-link="shop">Shop Essentials</a>
+      <a href="#hotel" data-nav-link="hotel">Cat Hotel Boarding</a>
+      <a href="#vet" data-nav-link="vet">Feline Vet Clinic</a>
+      <a href="#account" data-nav-link="account">My Cats & Bookings</a>
+    </div>
+  </header>
+
+  <!-- Main SPA View Container -->
+  <main id="app-main" tabindex="-1"></main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="brand">
+          <span class="brand-mark">
+            <svg viewBox="0 0 40 40" width="34" height="34" fill="none">
+              <rect width="40" height="40" rx="12" fill="#C66B3D"/>
+              <path d="M9 21L20 11L31 21" stroke="#FAF6F0" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="20" cy="26.5" r="5.5" fill="#FAF6F0"/>
+              <circle cx="13.5" cy="20.5" r="2.3" fill="#FAF6F0"/>
+              <circle cx="20" cy="17.8" r="2.3" fill="#FAF6F0"/>
+              <circle cx="26.5" cy="20.5" r="2.3" fill="#FAF6F0"/>
+            </svg>
+          </span>
+          <span class="brand-text">
+            <span class="brand-title">Aqill Nine Lives House</span>
+            <span class="brand-sub">EST. KUALA LUMPUR</span>
+          </span>
+        </div>
+        <p class="footer-desc">
+          A calm, cat-only sanctuary combining curated feline essentials, stress-free boutique hotel suites, and gentle certified veterinary care under one sunlit roof.
+        </p>
+        <div class="footer-meta">
+          <div>📍 No. 18, Jalan Sri Hartamas 8, 50480 Kuala Lumpur</div>
+          <div>🕘 Daily 9:00 AM – 8:00 PM · Vet Emergency 24/7</div>
+          <div>📞 +60 3-2789 9199 · hello@aqillninelives.my</div>
+        </div>
+      </div>
+
+      <div>
+        <h4>Explore</h4>
+        <ul class="footer-links">
+          <li><a href="#shop">Boutique Cat Shop</a></li>
+          <li><a href="#hotel">Cat Hotel & Daycare</a></li>
+          <li><a href="#vet">Feline Vet Clinic</a></li>
+          <li><a href="#account">My Cats & Vaccinations</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Popular Care</h4>
+        <ul class="footer-links">
+          <li><button type="button" class="link-plain" data-open-kittycam="1">Live Kitty Cam Preview</button></li>
+          <li><button type="button" class="link-plain" data-nav="hotel">Spa Grooming Add-Ons</button></li>
+          <li><button type="button" class="link-plain" data-nav="vet">Emergency Symptom Guide</button></li>
+          <li><button type="button" class="link-plain" data-nav="account">Purr Points & Rewards</button></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Join the Purr Letter</h4>
+        <p class="muted small">Monthly vet care reminders, seasonal suite promos & new toy drops.</p>
+        <form id="newsletter-form" class="newsletter-form">
+          <input type="email" id="newsletter-email" placeholder="you@email.com" required aria-label="Email address" />
+          <button type="submit" class="btn btn-primary btn-sm">Join</button>
+        </form>
+        <p class="tiny muted" style="margin-top:0.5rem;">Demo mode: All orders, bookings & profiles persist locally in your browser.</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 Aqill Nine Lives House. Crafted with care for every purr.</span>
+      <button type="button" class="link-plain small" id="btn-reset-demo">Reset Demo Data</button>
+    </div>
+  </footer>
+
+  <!-- Floating Cat Concierge Chat Widget -->
+  <button type="button" class="concierge-fab" id="concierge-fab" aria-label="Open Cat Concierge assistant">
+    <span class="concierge-fab-icon">💬</span>
+    <span class="concierge-fab-label">Ask Concierge</span>
+  </button>
+
+  <div class="concierge-panel" id="concierge-panel" hidden>
+    <div class="concierge-header">
+      <div>
+        <strong>Nine Lives Concierge</strong>
+        <span class="concierge-status"><span class="pulse-dot"></span> Online · Shop, Hotel & Vet Helper</span>
+      </div>
+      <button type="button" class="icon-btn-light" id="concierge-close" aria-label="Close chat">✕</button>
+    </div>
+    <div class="concierge-messages" id="concierge-messages"></div>
+    <div class="concierge-quick">
+      <button type="button" data-ask="What vaccines are needed for boarding?">Boarding vaccines?</button>
+      <button type="button" data-ask="What are your promo codes?">Promo codes?</button>
+      <button type="button" data-ask="My cat isn't eating, is it urgent?">Vet urgency?</button>
+    </div>
+    <form class="concierge-input" id="concierge-form">
+      <input type="text" id="concierge-text" placeholder="Ask about food, hotel suites, or vet..." autocomplete="off" />
+      <button type="submit" class="btn btn-primary btn-sm">Send</button>
+    </form>
+  </div>
+
+  <!-- Slide-Over Drawers & Modals Host -->
+  <div class="overlay" id="overlay" hidden></div>
+  <aside class="drawer" id="drawer" hidden aria-modal="true" role="dialog"></aside>
+  <div class="modal-wrap" id="modal-wrap" hidden aria-modal="true" role="dialog">
+    <div class="modal-card" id="modal-card"></div>
+  </div>
+
+  <!-- Toast Stack -->
+  <div class="toast-stack" id="toast-stack" aria-live="polite"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

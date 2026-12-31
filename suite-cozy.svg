@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F6EDE1"/>
+      <stop offset="100%" stop-color="#E4CEB4"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D4AE84"/>
+      <stop offset="100%" stop-color="#A67A4D"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFF0CC" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#FFF0CC" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <!-- Glass-framed Cozy Suite Alcove -->
+  <rect x="90" y="65" width="620" height="470" rx="28" fill="#FAF4EC" stroke="#2D2724" stroke-width="10"/>
+  <rect x="108" y="83" width="584" height="434" rx="20" fill="#F1E4D3"/>
+  <!-- Warm LED Cove Light -->
+  <rect x="160" y="95" width="480" height="10" rx="5" fill="#FFE6B3"/>
+  <polygon points="160,105 640,105 680,290 120,290" fill="url(#glow)"/>
+  <!-- Curved Wood Shelving -->
+  <path d="M 108 320 L 340 320 Q 375 320 375 285 L 375 260 L 420 260 L 420 355 Q 420 385 455 385 L 692 385 L 692 412 L 108 412 Z" fill="url(#wood)"/>
+  <!-- Curved Canvas Hammock -->
+  <path d="M 170 225 Q 290 295 410 225" fill="#FFFDF8" stroke="#C59D73" stroke-width="8" stroke-linecap="round"/>
+  <line x1="170" y1="225" x2="170" y2="120" stroke="#9C7A56" stroke-width="4"/>
+  <line x1="410" y1="225" x2="410" y2="120" stroke="#9C7A56" stroke-width="4"/>
+  <!-- Sleeping Curled Cat in Hammock -->
+  <g transform="translate(230, 195)">
+    <ellipse cx="62" cy="40" rx="46" ry="26" fill="#C66B3D"/>
+    <circle cx="32" cy="30" r="21" fill="#C66B3D"/>
+    <polygon points="16,18 14,0 29,12" fill="#A95328"/>
+    <polygon points="34,12 49,0 47,19" fill="#A95328"/>
+    <path d="M 21 31 Q 26 35 31 31" fill="none" stroke="#2D221C" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M 35 31 Q 40 35 44 31" fill="none" stroke="#2D221C" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M 96 46 Q 116 32 98 20" fill="none" stroke="#9E4A21" stroke-width="10" stroke-linecap="round"/>
+    <text x="12" y="-8" font-family="Georgia, serif" font-size="18" fill="#8C6A4A" opacity="0.7">z</text>
+    <text x="26" y="-22" font-family="Georgia, serif" font-size="14" fill="#8C6A4A" opacity="0.55">z</text>
+  </g>
+  <!-- Oatmeal Plush Bed Below -->
+  <rect x="465" y="330" width="180" height="55" rx="26" fill="#FAF6F0" stroke="#D9C4AC" stroke-width="4"/>
+  <rect x="488" y="344" width="134" height="28" rx="14" fill="#E8DED1"/>
+  <!-- Ceramic Fountain & Bowl -->
+  <ellipse cx="215" cy="482" rx="42" ry="14" fill="#2E5A4E"/>
+  <rect x="173" y="458" width="84" height="24" fill="#2E5A4E"/>
+  <ellipse cx="215" cy="458" rx="42" ry="14" fill="#DCEBE5"/>
+  <path d="M 215 456 Q 215 432 232 436" fill="none" stroke="#9FC2B6" stroke-width="4" stroke-linecap="round"/>
+  <!-- Litter Privacy Cube -->
+  <rect x="505" y="418" width="145" height="92" rx="16" fill="#FAF6F0" stroke="#D4BDA3" stroke-width="3"/>
+  <path d="M 548 510 L 548 468 A 28 28 0 0 1 604 468 L 604 510 Z" fill="#C9B49B"/>
+  <!-- Subtle glass reflection -->
+  <line x1="150" y1="88" x2="290" y2="510" stroke="#FFFFFF" stroke-width="26" opacity="0.16"/>
+  <line x1="205" y1="88" x2="345" y2="510" stroke="#FFFFFF" stroke-width="10" opacity="0.12"/>
+  <!-- Brass suite plaque -->
+  <rect x="340" y="38" width="120" height="32" rx="16" fill="#C89236"/>
+  <circle cx="364" cy="54" r="4" fill="#FFF7E6"/>
+  <circle cx="436" cy="54" r="4" fill="#FFF7E6"/>
+  <rect x="378" y="51" width="44" height="6" rx="3" fill="#FFF7E6" opacity="0.9"/>
+</svg>

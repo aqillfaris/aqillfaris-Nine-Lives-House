@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <linearGradient id="tbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF4EB"/>
+      <stop offset="100%" stop-color="#E7E0D3"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#tbg)"/>
+  <circle cx="300" cy="300" r="220" fill="#FFFFFF" opacity="0.55"/>
+  <!-- Slow-Feeder Wooden Puzzle Board -->
+  <rect x="92" y="330" width="290" height="145" rx="28" fill="#CCA277" stroke="#A67A4D" stroke-width="5"/>
+  <rect x="122" y="362" width="102" height="36" rx="18" fill="#FAF6F0"/>
+  <circle cx="150" cy="380" r="13" fill="#2E5A4E"/>
+  <rect x="242" y="362" width="108" height="36" rx="18" fill="#FAF6F0"/>
+  <circle cx="315" cy="380" r="13" fill="#C66B3D"/>
+  <rect x="122" y="414" width="142" height="36" rx="18" fill="#FAF6F0"/>
+  <circle cx="195" cy="432" r="13" fill="#C89236"/>
+  <circle cx="320" cy="432" r="18" fill="#7C5A3D"/>
+  <circle cx="320" cy="432" r="9" fill="#E6B35A"/>
+  <!-- Artisan Beechwood Feather Wand -->
+  <line x1="120" y1="128" x2="405" y2="275" stroke="#B68B5C" stroke-width="16" stroke-linecap="round"/>
+  <path d="M 405 275 Q 455 245 450 325 Q 445 365 468 380" fill="none" stroke="#8C7B6E" stroke-width="3"/>
+  <!-- Soft Natural Feathers -->
+  <g transform="translate(468, 380)">
+    <ellipse cx="18" cy="34" rx="16" ry="42" transform="rotate(-18 18 34)" fill="#FAF6F0" stroke="#DDD0C0" stroke-width="2"/>
+    <ellipse cx="-14" cy="28" rx="14" ry="38" transform="rotate(24 -14 28)" fill="#C66B3D" opacity="0.88"/>
+    <ellipse cx="2" cy="42" rx="11" ry="32" fill="#2E5A4E" opacity="0.85"/>
+    <circle cx="0" cy="0" r="7" fill="#C89236"/>
+  </g>
+  <!-- Wool Felt Play Balls -->
+  <circle cx="435" cy="185" r="38" fill="#C66B3D"/>
+  <circle cx="485" cy="238" r="32" fill="#2E5A4E"/>
+  <circle cx="395" cy="218" r="26" fill="#E3B34C"/>
+  <!-- Silvervine Chew Sticks -->
+  <rect x="200" y="128" width="128" height="14" rx="7" fill="#9E764F" transform="rotate(-16 264 135)"/>
+  <rect x="215" y="160" width="122" height="13" rx="6.5" fill="#B68C60" transform="rotate(-8 276 166)"/>
+  <circle cx="322" cy="118" r="7" fill="#6E8F78"/>
+</svg>

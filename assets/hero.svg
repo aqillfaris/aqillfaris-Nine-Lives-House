@@ -1,0 +1,212 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7EFE4"/>
+      <stop offset="55%" stop-color="#EFE2D0"/>
+      <stop offset="100%" stop-color="#E5D1B9"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#FFF7E6" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#F4D7AA" stop-opacity="0.15"/>
+    </linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#DCEAE2"/>
+      <stop offset="100%" stop-color="#F8EBD7"/>
+    </linearGradient>
+    <linearGradient id="oak" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C89B6E"/>
+      <stop offset="100%" stop-color="#9E7149"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#DEC6A9"/>
+      <stop offset="100%" stop-color="#C7A987"/>
+    </linearGradient>
+    <linearGradient id="ginger" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D9834D"/>
+      <stop offset="100%" stop-color="#B5592B"/>
+    </linearGradient>
+    <linearGradient id="bsh" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#9AA3A8"/>
+      <stop offset="100%" stop-color="#6F787D"/>
+    </linearGradient>
+    <filter id="soft" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#4A3628" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <!-- Warm Plaster Wall & Floor -->
+  <rect width="960" height="450" fill="url(#wall)"/>
+  <rect y="450" width="960" height="150" fill="url(#floor)"/>
+  <line x1="0" y1="450" x2="960" y2="450" stroke="#B79775" stroke-width="2" opacity="0.5"/>
+  <!-- Floor planks -->
+  <g stroke="#B89671" stroke-width="1.2" opacity="0.32">
+    <line x1="0" y1="485" x2="960" y2="485"/>
+    <line x1="0" y1="528" x2="960" y2="528"/>
+    <line x1="0" y1="572" x2="960" y2="572"/>
+    <line x1="180" y1="450" x2="110" y2="600"/>
+    <line x1="420" y1="450" x2="395" y2="600"/>
+    <line x1="680" y1="450" x2="725" y2="600"/>
+  </g>
+
+  <!-- Arched Kyoto Window -->
+  <path d="M 330 450 L 330 220 A 150 150 0 0 1 630 220 L 630 450 Z" fill="url(#sky)" stroke="#D4B896" stroke-width="14"/>
+  <path d="M 342 450 L 342 222 A 138 138 0 0 1 618 222 L 618 450 Z" fill="none" stroke="#FFFFFF" stroke-width="3" opacity="0.7"/>
+  <!-- Window mullions -->
+  <line x1="480" y1="84" x2="480" y2="450" stroke="#D4B896" stroke-width="7"/>
+  <line x1="337" y1="295" x2="623" y2="295" stroke="#D4B896" stroke-width="6"/>
+  <!-- Distant gentle hills & sun -->
+  <circle cx="535" cy="185" r="46" fill="#FBE5BA" opacity="0.9"/>
+  <path d="M 344 375 Q 420 330 495 362 Q 565 390 618 350 L 618 448 L 344 448 Z" fill="#C4D7CC" opacity="0.8"/>
+  <path d="M 344 405 Q 430 370 530 402 Q 580 415 618 392 L 618 448 L 344 448 Z" fill="#9EBCAE" opacity="0.65"/>
+
+  <!-- Diagonal Sunbeam -->
+  <polygon points="340,140 620,210 920,600 410,600" fill="url(#sun)" opacity="0.5"/>
+
+  <!-- Left Oak Cat Shelves -->
+  <rect x="70" y="185" width="185" height="22" rx="11" fill="url(#oak)" filter="url(#soft)"/>
+  <rect x="135" y="295" width="165" height="20" rx="10" fill="url(#oak)" filter="url(#soft)"/>
+  <!-- Wall bracket lines -->
+  <rect x="105" y="207" width="10" height="26" rx="4" fill="#8C623D"/>
+  <rect x="210" y="207" width="10" height="26" rx="4" fill="#8C623D"/>
+  <rect x="165" y="315" width="10" height="22" rx="4" fill="#8C623D"/>
+  <rect x="255" y="315" width="10" height="22" rx="4" fill="#8C623D"/>
+  <!-- Soft cushion on upper shelf -->
+  <rect x="92" y="167" width="138" height="22" rx="11" fill="#FBF7F0"/>
+
+  <!-- Potted Olive Tree (Left Floor) -->
+  <g filter="url(#soft)">
+    <ellipse cx="145" cy="498" rx="44" ry="12" fill="#4A3628" opacity="0.16"/>
+    <path d="M 110 420 L 180 420 L 170 492 Q 145 504 120 492 Z" fill="#C66B3D"/>
+    <rect x="105" y="410" width="80" height="16" rx="8" fill="#D57B4C"/>
+  </g>
+  <g stroke="#5B6B4F" stroke-width="5" fill="none" stroke-linecap="round">
+    <path d="M 145 412 Q 142 350 118 292"/>
+    <path d="M 145 412 Q 158 355 182 318"/>
+    <path d="M 135 358 Q 100 338 80 326"/>
+  </g>
+  <g fill="#6B8E78">
+    <ellipse cx="110" cy="285" rx="22" ry="9" transform="rotate(-35 110 285)"/>
+    <ellipse cx="132" cy="272" rx="19" ry="8" transform="rotate(28 132 272)"/>
+    <ellipse cx="96" cy="316" rx="20" ry="8" transform="rotate(-12 96 316)"/>
+    <ellipse cx="78" cy="328" rx="18" ry="7" transform="rotate(-40 78 328)"/>
+    <ellipse cx="176" cy="312" rx="22" ry="8" transform="rotate(18 176 312)"/>
+    <ellipse cx="195" cy="330" rx="18" ry="7" transform="rotate(42 195 330)"/>
+  </g>
+  <g fill="#4E7360">
+    <ellipse cx="122" cy="306" rx="18" ry="7" transform="rotate(18 122 306)"/>
+    <ellipse cx="164" cy="340" rx="17" ry="7" transform="rotate(-24 164 340)"/>
+    <ellipse cx="144" cy="296" rx="17" ry="6" transform="rotate(-18 144 296)"/>
+  </g>
+
+  <!-- Right Wall Decorative Arch Niche & Books -->
+  <path d="M 700 450 L 700 205 A 95 95 0 0 1 890 205 L 890 450 Z" fill="#E8D8C5"/>
+  <rect x="720" y="255" width="150" height="12" rx="6" fill="url(#oak)"/>
+  <rect x="720" y="345" width="150" height="12" rx="6" fill="url(#oak)"/>
+  <!-- Ceramic vase & diffuser -->
+  <ellipse cx="765" cy="233" rx="18" ry="22" fill="#FBF7F0"/>
+  <rect x="758" y="200" width="14" height="18" rx="5" fill="#FBF7F0"/>
+  <line x1="765" y1="200" x2="752" y2="170" stroke="#7A8E7D" stroke-width="3" stroke-linecap="round"/>
+  <line x1="765" y1="200" x2="782" y2="168" stroke="#7A8E7D" stroke-width="3" stroke-linecap="round"/>
+  <!-- Cute framed art / paw emblem -->
+  <rect x="802" y="190" width="54" height="65" rx="6" fill="#FAF6F0" stroke="#C89B6E" stroke-width="3"/>
+  <circle cx="829" cy="228" r="10" fill="#D5946F" opacity="0.7"/>
+  <circle cx="817" cy="214" r="4.5" fill="#D5946F" opacity="0.7"/>
+  <circle cx="829" cy="209" r="4.5" fill="#D5946F" opacity="0.7"/>
+  <circle cx="841" cy="214" r="4.5" fill="#D5946F" opacity="0.7"/>
+
+  <!-- Soft Cream Linen Floor Rug -->
+  <ellipse cx="485" cy="512" rx="265" ry="52" fill="#FAF4EC" opacity="0.92" filter="url(#soft)"/>
+  <ellipse cx="485" cy="512" rx="238" ry="41" fill="none" stroke="#DFC8B0" stroke-width="2" stroke-dasharray="8 6"/>
+
+  <!-- Round Rattan Pouf Cushion (Center Right) -->
+  <g filter="url(#soft)">
+    <ellipse cx="598" cy="496" rx="92" ry="26" fill="#C9A276"/>
+    <path d="M 506 472 Q 506 502 598 504 Q 690 502 690 472 L 690 486 Q 690 518 598 520 Q 506 518 506 486 Z" fill="#B68B5C"/>
+    <ellipse cx="598" cy="470" rx="90" ry="25" fill="#FAF5ED"/>
+  </g>
+
+  <!-- British Shorthair Cat (Sitting Peacefully on Upper Shelf) -->
+  <g transform="translate(115, 78)" filter="url(#soft)">
+    <!-- Tail -->
+    <path d="M 96 86 Q 134 90 132 72 Q 130 58 112 64" fill="none" stroke="#7A8489" stroke-width="14" stroke-linecap="round"/>
+    <!-- Body -->
+    <ellipse cx="64" cy="70" rx="40" ry="30" fill="url(#bsh)"/>
+    <ellipse cx="64" cy="82" rx="28" ry="16" fill="#CBD1D4" opacity="0.45"/>
+    <!-- Paws tucked -->
+    <ellipse cx="46" cy="92" rx="13" ry="7" fill="#B5BDC0"/>
+    <ellipse cx="76" cy="92" rx="13" ry="7" fill="#B5BDC0"/>
+    <!-- Head -->
+    <circle cx="48" cy="36" r="28" fill="url(#bsh)"/>
+    <!-- Ears -->
+    <polygon points="24,22 22,0 42,14" fill="#7D878C"/>
+    <polygon points="28,19 27,7 38,15" fill="#DFB8B4"/>
+    <polygon points="56,14 74,0 74,23" fill="#7D878C"/>
+    <polygon points="59,15 70,7 69,19" fill="#DFB8B4"/>
+    <!-- Serene Happy Closed Eyes -->
+    <path d="M 35 37 Q 41 42 46 37" fill="none" stroke="#2D3133" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M 52 37 Q 58 42 63 37" fill="none" stroke="#2D3133" stroke-width="2.6" stroke-linecap="round"/>
+    <!-- Nose & Mouth -->
+    <polygon points="46,44 52,44 49,48" fill="#D99B97"/>
+    <path d="M 44 50 Q 49 54 54 50" fill="none" stroke="#2D3133" stroke-width="2" stroke-linecap="round"/>
+    <!-- Collar with tiny gold bell -->
+    <path d="M 28 57 Q 50 67 71 57" fill="none" stroke="#C66B3D" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="49" cy="65" r="5" fill="#E3B34C"/>
+  </g>
+
+  <!-- Ginger Tabby Cat (Curled on Center Rattan Pouf) -->
+  <g transform="translate(520, 388)" filter="url(#soft)">
+    <!-- Tail curling around front -->
+    <path d="M 122 86 Q 152 106 112 114 Q 68 122 36 108" fill="none" stroke="#B95D2D" stroke-width="15" stroke-linecap="round"/>
+    <!-- Cozy body -->
+    <ellipse cx="78" cy="72" rx="54" ry="38" fill="url(#ginger)"/>
+    <!-- Tabby stripes -->
+    <path d="M 65 40 Q 70 55 62 68" fill="none" stroke="#8E421B" stroke-width="5" stroke-linecap="round" opacity="0.5"/>
+    <path d="M 85 37 Q 92 54 83 70" fill="none" stroke="#8E421B" stroke-width="5" stroke-linecap="round" opacity="0.5"/>
+    <path d="M 105 44 Q 112 58 103 74" fill="none" stroke="#8E421B" stroke-width="5" stroke-linecap="round" opacity="0.5"/>
+    <!-- Cream chest -->
+    <ellipse cx="52" cy="84" rx="22" ry="18" fill="#FBEADB" opacity="0.9"/>
+    <!-- Head -->
+    <circle cx="42" cy="48" r="31" fill="url(#ginger)"/>
+    <!-- Ears -->
+    <polygon points="15,32 10,4 34,20" fill="#B95D2D"/>
+    <polygon points="19,28 16,11 30,22" fill="#F2C8B6"/>
+    <polygon points="50,20 71,4 70,32" fill="#B95D2D"/>
+    <polygon points="53,22 66,11 65,28" fill="#F2C8B6"/>
+    <!-- Cream muzzle -->
+    <ellipse cx="42" cy="58" rx="14" ry="10" fill="#FBEADB"/>
+    <!-- Gentle amber eyes -->
+    <circle cx="31" cy="46" r="4.8" fill="#2B211B"/>
+    <circle cx="32.5" cy="44.5" r="1.8" fill="#FFFFFF"/>
+    <circle cx="53" cy="46" r="4.8" fill="#2B211B"/>
+    <circle cx="54.5" cy="44.5" r="1.8" fill="#FFFFFF"/>
+    <!-- Nose & whiskers -->
+    <polygon points="39,53 45,53 42,57" fill="#D57B6E"/>
+    <g stroke="#F8E7D6" stroke-width="1.6" stroke-linecap="round">
+      <line x1="28" y1="56" x2="8" y2="53"/>
+      <line x1="28" y1="60" x2="9" y2="63"/>
+      <line x1="56" y1="56" x2="76" y2="53"/>
+      <line x1="56" y1="60" x2="75" y2="63"/>
+    </g>
+    <!-- Sage collar -->
+    <path d="M 21 71 Q 43 82 65 71" fill="none" stroke="#2E5A4E" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="43" cy="80" r="5" fill="#E3B34C"/>
+  </g>
+
+  <!-- Ceramic Water & Food Bowls (Center Left Floor) -->
+  <g transform="translate(310, 486)" filter="url(#soft)">
+    <rect x="0" y="18" width="128" height="14" rx="5" fill="url(#oak)"/>
+    <rect x="10" y="30" width="8" height="16" rx="3" fill="#8C623D"/>
+    <rect x="110" y="30" width="8" height="16" rx="3" fill="#8C623D"/>
+    <!-- Cream bowl -->
+    <path d="M 14 4 Q 14 22 36 22 Q 58 22 58 4 Z" fill="#FAF6F0" stroke="#DDD0C0" stroke-width="1.5"/>
+    <ellipse cx="36" cy="4" rx="22" ry="6" fill="#C68E5D"/>
+    <!-- Sage water bowl -->
+    <path d="M 70 4 Q 70 22 92 22 Q 114 22 114 4 Z" fill="#E7F1ED" stroke="#BDD2C8" stroke-width="1.5"/>
+    <ellipse cx="92" cy="4" rx="22" ry="6" fill="#8AB2A5"/>
+  </g>
+
+  <!-- Hanging Warm Pendant Lamp -->
+  <line x1="480" y1="0" x2="480" y2="58" stroke="#6E5A4C" stroke-width="2.5"/>
+  <path d="M 442 82 Q 480 42 518 82 Z" fill="#FAF2E6" stroke="#D8C2AA" stroke-width="2"/>
+  <ellipse cx="480" cy="82" rx="38" ry="8" fill="#FBE6BC"/>
+</svg>

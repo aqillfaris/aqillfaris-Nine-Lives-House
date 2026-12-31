@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="vbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E7F2ED"/>
+      <stop offset="100%" stop-color="#CFE2DA"/>
+    </linearGradient>
+    <linearGradient id="vtable" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D9B48B"/>
+      <stop offset="100%" stop-color="#B08456"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#vbg)"/>
+  <!-- Calm Botanical Arch Backdrop -->
+  <path d="M 150 560 L 150 245 A 250 250 0 0 1 650 245 L 650 560 Z" fill="#FAF6F0" opacity="0.92"/>
+  <!-- Soft Botanical Leaves -->
+  <g fill="#6E9C8B" opacity="0.28">
+    <ellipse cx="140" cy="240" rx="68" ry="26" transform="rotate(-38 140 240)"/>
+    <ellipse cx="185" cy="180" rx="54" ry="20" transform="rotate(-60 185 180)"/>
+    <ellipse cx="660" cy="250" rx="70" ry="26" transform="rotate(35 660 250)"/>
+    <ellipse cx="620" cy="185" rx="52" ry="20" transform="rotate(62 620 185)"/>
+  </g>
+  <!-- Clinic Medical Cross Emblem (Subtle) -->
+  <circle cx="400" cy="118" r="34" fill="#2E5A4E"/>
+  <rect x="392" y="98" width="16" height="40" rx="5" fill="#FAF6F0"/>
+  <rect x="380" y="110" width="40" height="16" rx="5" fill="#FAF6F0"/>
+  <!-- Warm Wooden Exam Table & Soft Linen Towel -->
+  <rect x="115" y="420" width="570" height="28" rx="14" fill="url(#vtable)"/>
+  <rect x="165" y="448" width="24" height="130" rx="8" fill="#8C633B"/>
+  <rect x="611" y="448" width="24" height="130" rx="8" fill="#8C633B"/>
+  <rect x="195" y="400" width="410" height="28" rx="14" fill="#F2F7F4" stroke="#C5DDD3" stroke-width="2"/>
+  <!-- Calm British Shorthair Patient -->
+  <g transform="translate(275, 222)">
+    <path d="M 192 162 Q 252 164 252 134 Q 252 110 218 118" fill="none" stroke="#808A90" stroke-width="20" stroke-linecap="round"/>
+    <ellipse cx="122" cy="128" rx="78" ry="56" fill="#929DA3"/>
+    <ellipse cx="122" cy="150" rx="54" ry="26" fill="#DCE2E5" opacity="0.5"/>
+    <ellipse cx="86" cy="176" rx="22" ry="12" fill="#B9C1C5"/>
+    <ellipse cx="154" cy="176" rx="22" ry="12" fill="#B9C1C5"/>
+    <!-- Head -->
+    <circle cx="106" cy="64" r="54" fill="#929DA3"/>
+    <polygon points="56,36 52,-4 90,22" fill="#7D878D"/>
+    <polygon points="64,30 62,8 82,23" fill="#E3BCBA"/>
+    <polygon points="122,22 158,-4 156,36" fill="#7D878D"/>
+    <polygon points="128,23 148,8 147,30" fill="#E3BCBA"/>
+    <!-- Big gentle calm eyes -->
+    <circle cx="84" cy="64" r="9.5" fill="#C98F35"/>
+    <circle cx="84" cy="64" r="5.5" fill="#231F1D"/>
+    <circle cx="86" cy="61" r="2.2" fill="#FFFFFF"/>
+    <circle cx="128" cy="64" r="9.5" fill="#C98F35"/>
+    <circle cx="128" cy="64" r="5.5" fill="#231F1D"/>
+    <circle cx="130" cy="61" r="2.2" fill="#FFFFFF"/>
+    <polygon points="101,78 111,78 106,84" fill="#DC9D99"/>
+    <path d="M 96 89 Q 106 96 116 89" fill="none" stroke="#2D3236" stroke-width="2.8" stroke-linecap="round"/>
+    <!-- Heart warmth badge -->
+    <path d="M 192 24 C 192 14, 206 10, 212 20 C 218 10, 232 14, 232 24 C 232 37, 212 48, 212 48 C 212 48, 192 37, 192 24 Z" fill="#C66B3D"/>
+  </g>
+  <!-- Stethoscope gracefully draped on table -->
+  <path d="M 520 398 Q 575 340 605 398 Q 625 435 660 402" fill="none" stroke="#2E5A4E" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="516" cy="400" r="18" fill="#E5E9E7" stroke="#2E5A4E" stroke-width="6"/>
+  <circle cx="516" cy="400" r="6" fill="#C66B3D"/>
+  <!-- Small amber vitamin bottle -->
+  <rect x="172" y="346" width="46" height="58" rx="10" fill="#C89236"/>
+  <rect x="180" y="330" width="30" height="18" rx="5" fill="#2E5A4E"/>
+  <rect x="172" y="366" width="46" height="24" fill="#FAF6F0"/>
+</svg>
